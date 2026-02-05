@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini demo (HTML+CSS+JS)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Mini demo</h1>
+    <p class="muted">
+      Klikni gumb, spremeni temo ali dodaj opravilo. Shrani se v LocalStorage.
+    </p>
+
+    <section class="row">
+      <button id="btnHello" class="btn">Reci živjo</button>
+      <button id="btnTheme" class="btn btn--ghost" aria-pressed="false">🌙 Temna tema</button>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>Opravila</h2>
+      <form id="todoForm" class="row">
+        <input id="todoInput" class="input" placeholder="Npr. kupi mleko…" autocomplete="off" />
+        <button class="btn" type="submit">Dodaj</button>
+      </form>
+
+      <ul id="todoList" class="list" aria-live="polite"></ul>
+
+      <p class="muted small">
+        Namig: Po reload-u strani opravila ostanejo (LocalStorage).
+      </p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
